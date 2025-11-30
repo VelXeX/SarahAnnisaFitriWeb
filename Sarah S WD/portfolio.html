@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio karya [Nama Anda] - Koleksi gambar dan video proyek.">
+    <title>Portofolio - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #F8F8FF 0%, #E6E6FA 100%); color: #6A0DAD; line-height: 1.8; transition: opacity 0.5s ease; }
+        header { background: linear-gradient(90deg, #6A0DAD 0%, #DDA0DD 100%); padding: 1.5rem; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 10px rgba(0,0,0,0.2); border-bottom: 3px solid #DDA0DD; }
+        nav { display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { color: #FFFFFF; text-decoration: none; margin: 0 1.5rem; padding: 0.75rem 1.5rem; font-weight: 700; border: 2px solid transparent; border-radius: 25px; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a:hover { background-color: #FFFFFF; color: #6A0DAD; border-color: #DDA0DD; box-shadow: 0 0 15px rgba(221, 160, 221, 0.5); transform: translateY(-2px); }
+        main { max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+        h2 { font-size: 2.5rem; text-align: center; margin-bottom: 2rem; color: #6A0DAD; }
+        .grid-images { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 4rem; }
+        .grid-images img { width: 100%; border-radius: 15px; transition: transform 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .grid-images img:hover { transform: scale(1.05); }
+        .video-section { margin-top: 4rem; padding: 3rem; background: linear-gradient(135deg, #DDA0DD 0%, #E6E6FA 100%); border-radius: 20px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); color: #FFFFFF; text-align: center; }
+        .video-section h3 { font-size: 2rem; margin-bottom: 1rem; color: #6A0DAD; }
+        .video-section video { width: 100%; max-width: 700px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .fade-in { opacity: 0; animation: fadeIn 1.5s ease-in-out forwards; }
+        @keyframes fadeIn { to { opacity: 1; } }
+        @media (max-width: 768px) { nav { flex-direction: column; } nav a { margin: 0.5rem 0; } main { padding: 2rem 1rem; } .grid-images { grid-template-columns: 1fr; } .video-section { padding: 2rem; } .video-section video { max-width: 100%; } }
+    </style>
+</head>
+<body class="fade-in">
+    <header>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="portfolio.html">PORTOFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Portofolio Saya</h2>
+        <div class="grid-images">
+            <div><img src="e61f9797-a7cd-4453-a497-aa8b0c25387a.jpg" alt="Portofolio 1" width="220" height="461" loading="lazy">
+              <p> Makeup wisuda&nbsp;</p>
+              <p>&nbsp;</p>
+            </div>
+            <div><img src="ce29b584-17e7-46d5-9f15-a1be52b1dbee.jpg" alt="Portofolio 2" loading="lazy"><p>Makeup undangan&nbsp;</p>
+            </div>
+            <div><img src="83197611-b35d-4a3f-bc24-7c9f72b64504.jpg" alt="Portofolio 3" loading="lazy"><p>Makeup Pager Ayu&nbsp;&nbsp;</p>
+            </div>
+            <div><img src="4f3445a6-aed3-4dea-90d0-9270d3b6aeee.jpg" alt="Portofolio 4" width="220" height="440" loading="lazy"><p>Tarian Bali ditempat LKP dan Tamu dari Malaysia&nbsp; &nbsp; &nbsp; &nbsp;</p>
+            </div>
+            <div><img src="44bde0da-adb0-4a1d-970e-d64316abaddf.jpg" alt="Portofolio 5" width="220" height="440" loading="lazy"><p>&nbsp;Perform yel yel dari kelompok 3 LKP  &nbsp;</p>
+            </div>
+            <div><img src="59be76fe-f9ff-4c0a-b46f-4985a03c2f8f.jpg" alt="Portofolio 6" width="220" height="440" loading="lazy"><p>Perform Tari Bali &amp; memperkenalkan LKP&nbsp; &nbsp;&nbsp;</p>
+            </div>
+		</div>
+		 <h2>Sertifikat Saya</h2>
+		<div <center> </center>>
+           <center> <div><img src="WhatsApp Image 2025-11-29 at 9.52.20 AM.jpeg" alt="Portofolio 1" width="945" height="1280" loading="lazy"> 
+              <p> Sertifikat Make Up Contes&nbsp;&nbsp;</p>
+              <p>&nbsp;</p>
+            </div> 
+        <section class="video-section">
+            <h3>Video Portofolio</h3>
+            <video controls><source src="WhatsApp Video 2025-11-29 at 12.12.09 AM.mp4" type="video/mp4"></video>
+            <p>Video Before - After Makaup&nbsp;&nbsp;</p>
+        </section>
+    </main>
+    <script>
+        window.addEventListener('load', () => { document.body.style.opacity = 1; });
+    </script>
+</body>
+</html>

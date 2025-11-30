@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profil pribadi [Nama Anda] - Penjelasan diri, pendidikan, skills, dan hobby.">
+    <title>Portofolio - Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #F8F8FF 0%, #E6E6FA 100%); color: #6A0DAD; line-height: 1.8; transition: opacity 0.5s ease; }
+        header { background: linear-gradient(90deg, #6A0DAD 0%, #DDA0DD 100%); padding: 1.5rem; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 10px rgba(0,0,0,0.2); border-bottom: 3px solid #DDA0DD; }
+        nav { display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { color: #FFFFFF; text-decoration: none; margin: 0 1.5rem; padding: 0.75rem 1.5rem; font-weight: 700; border: 2px solid transparent; border-radius: 25px; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a:hover { background-color: #FFFFFF; color: #6A0DAD; border-color: #DDA0DD; box-shadow: 0 0 15px rgba(221, 160, 221, 0.5); transform: translateY(-2px); }
+        main { max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+        section { margin-bottom: 3rem; padding: 2rem; background: linear-gradient(135deg, #DDA0DD 0%, #E6E6FA 100%); border-radius: 20px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); color: #FFFFFF; }
+        section h2 { font-size: 2rem; margin-bottom: 1rem; color: #6A0DAD; }
+        .intro { display: flex; align-items: center; gap: 2rem; }
+        .intro img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #FFFFFF; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .intro p { flex: 1; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .grid img { width: 100%; border-radius: 15px; transition: transform 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .grid img:hover { transform: scale(1.05); }
+        .fade-in { opacity: 0; animation: fadeIn 1.5s ease-in-out forwards; }
+        @keyframes fadeIn { to { opacity: 1; } }
+        @media (max-width: 768px) { nav { flex-direction: column; } nav a { margin: 0.5rem 0; } main { padding: 2rem 1rem; } .grid { grid-template-columns: 1fr; } .intro { flex-direction: column; text-align: center; } }
+    </style>
+</head>
+<body class="fade-in">
+    <header>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="portfolio.html">PORTOFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Penjelasan Diri</h2>
+            <div class="intro">
+                <img src="PP.jpg" alt="Foto diri [Nama Anda]" loading="lazy">
+                <p>Saya adalah sorang mahasiswa di STMIK LiKMI, saya mengambil jurusan Bisnis Computing. Saya merupakan seorang yang sangat antusias akan dunia teknologi. Selain itu saya juga merupakan seorang yang inovatif dan senang mempelajari hal baru, Selain dunia akademik, saya juga aktif mengembangkan diri di luar kampus. Saya memiliki hobi berenang yang membantu saya tetap fokus dan disiplin, serta menyanyi sebagai bentuk ekspresi dan kreativitas. </p>
+            </div>
+        </section>
+        <section>
+            <h2>Riwayat Pendidikan</h2>
+            <ul>
+                <li> SD Negri Nilem 1 - [2011-2017] LULUS</li>
+                <li>SMP Negri 13  - [2017-2020] LULUS</li>
+				<li>SMA BPI - [2020-2023] LULUS</li>
+				<li>STMIK LIKMI - [2025-Sekarang] BELUM LULUS</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Skills</h2>
+            <div class="grid">
+                <div><img src="Screenshot 2025-11-28 200943.png" alt="CAPCUT" loading="lazy"><p>CAPCUT</p></div>
+                <div><img src="Screenshot 2025-11-28 201004.png" alt="CANVA" loading="lazy"><p>CANVA</p></div>
+                <div><img src="Screenshot 2025-11-28 201050.png" alt="Ms.Office" width="615" height="316" loading="lazy"><p>Ms.Office</p></div>
+            </div>
+        </section>
+        <section>
+            <h2>Hobby</h2>
+            <div class="grid">
+                <div><img src="Screenshot 2025-11-13 224750.png" alt="Hobby 1" loading="lazy"><p>Make Up</p></div>
+                <div><img src="Screenshot 2025-11-13 224827.png" alt="Hobby 2" loading="lazy"><p>Singing</p></div>
+                <div><img src="Screenshot 2025-11-13 224908.png" alt="Hobby 3" loading="lazy"><p>Swiming</p></div>
+            </div>
+        </section>
+    </main>
+    <script>
+        window.addEventListener('load', () => { document.body.style.opacity = 1; });
+    </script>
+</body>
+</html>
